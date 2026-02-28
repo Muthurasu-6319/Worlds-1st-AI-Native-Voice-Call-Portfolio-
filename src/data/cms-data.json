@@ -1,0 +1,41 @@
+{
+  "about": {
+    "name": "Muthurasu",
+    "title": "Full Stack Developer",
+    "bio": "Full Name: Muthurasu M\n\nEducation: Final year B.Sc. Computer Science at Arulmigu Kalasalingam College of Arts & Science (AKCAS), Krishnankovil (Batch of 2026).\n\nSchooling: Completed Computer Science group at Thiyagaraja Higher Secondary School.\n\nThe Turning Point\nInitially an average student, my tech journey truly began during a remote Web Development internship in Srivilliputtur after my first year. Starting with zero knowledge of HTML, I learned through persistent questioning and curiosity. My performance led me to join their core team, where I worked on WordPress and eventually transitioned into Full-Stack development.\n\nThe \"Vibe Coding\" Breakthrough\nThe real shift happened during my first major Full-Stack project. With a 1-month deadline almost up, I discovered the power of Gemini and \"Vibe Coding.\" I pulled an overnight session and completed the entire project using AI-assisted coding. This sparked my passion for Generative AI and rapid product building.\n\n🛠️ Skills & Expertise\nI specialize in building intelligent, scalable applications using modern stacks:\n\nFull-Stack Development: MERN Stack (MongoDB, Express.js, React, Node.js).\n\nProgramming: Python Stack.\n\nArtificial Intelligence: Generative AI, AI Agents, AI Automation, RAG (Retrieval-Augmented Generation) Models, and Large Language Models (LLMs).\n\nRapid Prototyping: Expert in \"Vibe Coding\" to turn ideas into functional SaaS products quickly.\n\n💼 Professional Experience & Leadership\nCodingrim & GenSaaS\nPart-time Developer & Intern: After excelling in a MERN stack internship by Codingrim, I was offered a part-time role and professional training.\n\nHead of GenSaaS Community: Currently leading the GenSaaS community (an initiative by Codingrim) to bridge the gap between fundamentals and future-ready AI SaaS products.\n\nSpeaker: Conducted a major webinar on \"Decoding The AI Revolution: From Fundamentals to Future-Ready SaaS\" (Feb 28, 2026).\n\nGoogle Student Ambassador\nAs a Google Student Ambassador, I actively organize tech events, workshops, and competitions at AKCAS to foster a developer culture on campus.\n\nKey Projects\nSMM Scheduler: Developed a comprehensive Social Media Management tool as my final year college project, integrated with my work at Codingrim.\n\nAI Portfolio: Building a self-answering AI portfolio to showcase my journey and technical capabilities.\n\n🎯 Vision\nI believe that anyone can learn to build great things if they have the right tools and mindset. Through GenSaaS, I aim to empower students and developers to master AI Agents and Automation to build the next generation of software.",
+    "avatarUrl": "https://ik.imagekit.io/muthurasu/New%20Folder/my.jpg?updatedAt=1761490838636",
+    "location": "India"
+  },
+  "projects": [
+    {
+      "id": "4070cdcc-e4ee-4fc0-976d-40096d075a01",
+      "name": "NRK Aura Luxury Bangle shop(E-Commerce Website)",
+      "imageUrl": "",
+      "shortDescription": "",
+      "githubUrl": "https://github.com/Muthurasu-6319/nrk-aura-shop",
+      "tags": [
+        "React-Node-MySQL"
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "id": "5e2733c9-b1ac-436e-9dba-db74f3422345",
+      "name": "MongoDB, ExpressJS, ReactJS, NodeJS",
+      "description": "",
+      "relatedProjectIds": []
+    }
+  ],
+  "experience": [],
+  "contact": {
+    "email": "muthurasu6319@gmail.com",
+    "github": "",
+    "linkedin": "",
+    "interviewEmail": "muthurasu6319@gmail.com"
+  },
+  "ai": {
+    "openRouterApiKey": "",
+    "openRouterModel": "qwen/qwen3-vl-235b-a22b-thinking",
+    "githubToken": ""
+  }
+}
